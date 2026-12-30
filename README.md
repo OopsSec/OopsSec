@@ -1,5 +1,3 @@
-## OopsSec
-
 I build backend services and tools for industrial automation. I’m open to senior backend, systems integration and engineering software roles.
 
 Рассматриваю предложения по бэкенду, интеграции АСУ ТП и инженерному ПО. Мне интересны задачи, где нужно разобраться в устройстве формата и проверить, что при переносе ничего не потерялось.
@@ -8,13 +6,13 @@ I build backend services and tools for industrial automation. I’m open to seni
 
 ### [splan2dxf](https://github.com/OopsSec/splan2dxf)
 
-A teacher sends an sPlan schematic. The student needs to edit it in AutoCAD. The converter runs the same Go code on Windows and in a browser through WebAssembly. Drawings stay on the device.
+I built this converter so students could edit sPlan drawings in AutoCAD. The Windows app and the browser version share the same Go code. The browser runs it locally using WebAssembly, so drawings stay on the device.
 
 <a href="https://oopssec.github.io/splan2dxf/ru/splan-v-excel/#sheets"><img src="https://raw.githubusercontent.com/OopsSec/splan2dxf/main/docs/overview.svg" width="810" alt="R1 on sheet 2 is highlighted in the circuit and the parts list. На листе 2 выделен R1 номиналом 470 Ом."></a>
 
 [Open the three-sheet example](https://oopssec.github.io/splan2dxf/splan-to-excel/#sheets) · [Открыть перечень](https://oopssec.github.io/splan2dxf/ru/splan-v-excel/#sheets) · [Windows x64 ZIP](https://github.com/OopsSec/splan2dxf/releases/latest/download/SPlan8ToDXF_Win64.zip)
 
-В каждом из трёх листов есть резистор R1. Нажмите в перечне на R1 второго листа. На схеме выделится резистор 470 Ом.
+На каждом из трёх листов есть резистор R1. Выберите в перечне R1 со второго листа. На схеме выделится резистор 470 Ом.
 
 ### Engineering notes · Из практики
 

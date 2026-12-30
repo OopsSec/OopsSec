@@ -16,8 +16,8 @@ I built this converter so students could edit sPlan drawings in AutoCAD. The Win
 
 ### Engineering notes · Из практики
 
-- **File handling** — [rolling back a failed export](https://github.com/OopsSec/splan2dxf/blob/v1.12.0/internal/converter/main.go#L190-L284) and [testing eight simultaneous saves](https://github.com/OopsSec/splan2dxf/blob/v1.12.0/internal/converter/io_compat_test.go#L230-L271).
+- **File handling** — [rolling back a failed export](https://github.com/OopsSec/splan2dxf/blob/v1.13.1/internal/converter/main.go#L190-L284) and [testing eight simultaneous saves](https://github.com/OopsSec/splan2dxf/blob/v1.13.1/internal/converter/io_compat_test.go#L230-L271).
 - **CAD** — [a contributor’s AutoCAD check](https://github.com/OopsSec/splan2dxf/blob/main/docs/AUTOCAD.md#english) showed why moving a grouped component can leave a gap in a wire. [Two public drawings](https://github.com/OopsSec/splan2dxf/blob/main/verification/README.md#freecad) let you check the scale and text in FreeCAD.
-- **WebAssembly** — [matching references to drawing labels](https://github.com/OopsSec/splan2dxf/blob/v1.12.0/internal/converter/web_wasm.go#L209-L229) and [checking R1 against R10 and R11](https://github.com/OopsSec/splan2dxf/blob/v1.12.0/verification/xlsx.py#L275-L326).
+- **WebAssembly** — [matching references to drawing labels](https://github.com/OopsSec/splan2dxf/blob/v1.13.1/internal/converter/web_wasm.go#L233-L254) and [checking R1 against R10 and R11](https://github.com/OopsSec/splan2dxf/blob/v1.13.1/verification/xlsx.py#L379-L427).
 
 [Development plan · План разработки](https://github.com/OopsSec/splan2dxf/blob/main/docs/ROADMAP.md) · [Contribute · Как помочь](https://github.com/OopsSec/splan2dxf/blob/main/.github/CONTRIBUTING.md)
